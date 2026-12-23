@@ -6,9 +6,9 @@ The repository is private because it is a client's product. This one is public s
 
 | As of 2026-12-23 | |
 |---|---|
-| Merged pull requests since 2025-10-12 | **13081** |
-| Merged in the last 30 days | **1186** |
-| Test files on `main` | **4374** |
+| Merged pull requests since 2025-10-12 | **13091** |
+| Merged in the last 30 days | **1196** |
+| Test files on `main` | **4380** |
 | Database migrations | **426** |
 
 How it is produced: [`proof-snapshot.mjs`](proof-snapshot.mjs) runs `gh api search/issues` against the repository and `git ls-tree` on its `main` branch, then writes `proof.json`. The query strings ship inside the JSON. Nothing is typed by hand.

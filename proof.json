@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-23T19:12:58.151Z",
+  "generated_at": "2026-12-23T21:50:05.752Z",
   "repo": "growthpigs/alpha-war-room",
   "repo_private": true,
   "method": "gh api search/issues (authenticated); tree counts from git ls-tree on origin/main",
   "first_merged_pr": "2025-10-12T11:13:10Z",
   "counts": {
     "merged_prs_total": {
-      "value": 13081,
+      "value": 13091,
       "query": "repo:growthpigs/alpha-war-room is:pr is:merged"
     },
     "merged_prs_30d": {
-      "value": 1186,
+      "value": 1196,
       "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:>=2026-11-23"
     },
     "merged_prs_7d": {
-      "value": 241,
+      "value": 251,
       "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:>=2026-12-16"
     },
     "issues_closed_total": {
@@ -22,23 +22,23 @@
       "query": "repo:growthpigs/alpha-war-room is:issue is:closed"
     },
     "issues_open": {
-      "value": 3088,
+      "value": 3090,
       "query": "repo:growthpigs/alpha-war-room is:issue is:open"
     }
   },
   "tree": {
-    "commits_main": 27679,
-    "commits_30d": 2049,
-    "test_files": 4374,
-    "source_files_ts": 7661,
+    "commits_main": 27697,
+    "commits_30d": 2067,
+    "test_files": 4380,
+    "source_files_ts": 7674,
     "migrations": 426,
     "workflow_files": 138,
-    "head": "8d925adf8f"
+    "head": "1b2f8bcca8"
   },
   "contributors": [
     {
       "login": "growthpigs",
-      "contributions": 17440
+      "contributions": 17458
     },
     {
       "login": "claude",
@@ -59,11 +59,11 @@
   ],
   "workflows": 151,
   "languages": {
-    "TypeScript": 75757136,
+    "TypeScript": 75938617,
     "HTML": 25031001,
-    "JavaScript": 3686376,
+    "JavaScript": 3690336,
     "CSS": 2304283,
-    "Shell": 1763151,
+    "Shell": 1763415,
     "Python": 618827,
     "PLpgSQL": 139707,
     "Dockerfile": 1156
