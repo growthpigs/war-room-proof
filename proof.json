@@ -1,70 +1,71 @@
 {
-  "generated_at": "2026-09-18T03:10:06.565Z",
+  "generated_at": "2026-12-23T17:02:52.808Z",
   "repo": "growthpigs/alpha-war-room",
   "repo_private": true,
   "method": "gh api search/issues (authenticated); tree counts from git ls-tree on origin/main",
   "first_merged_pr": "2025-10-12T11:13:10Z",
   "counts": {
     "merged_prs_total": {
-      "value": 8163,
+      "value": 13081,
       "query": "repo:growthpigs/alpha-war-room is:pr is:merged"
     },
     "merged_prs_30d": {
-      "value": 1721,
-      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:>=2026-08-19"
+      "value": 1186,
+      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:>=2026-11-23"
     },
     "merged_prs_7d": {
-      "value": 346,
-      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:>=2026-09-11"
+      "value": 241,
+      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:>=2026-12-16"
     },
     "issues_closed_total": {
-      "value": 2083,
+      "value": 3144,
       "query": "repo:growthpigs/alpha-war-room is:issue is:closed"
     },
     "issues_open": {
-      "value": 2266,
+      "value": 3081,
       "query": "repo:growthpigs/alpha-war-room is:issue is:open"
     }
   },
   "tree": {
-    "commits_main": 5200,
-    "commits_30d": 2381,
-    "test_files": 2327,
-    "source_files_ts": 4212,
-    "migrations": 281,
-    "workflow_files": 84,
-    "head": "5509ad884"
+    "commits_main": 27679,
+    "commits_30d": 2050,
+    "test_files": 4374,
+    "source_files_ts": 7661,
+    "migrations": 426,
+    "workflow_files": 138,
+    "head": "8d925adf8f"
   },
   "contributors": [
     {
       "login": "growthpigs",
-      "contributions": 9707
+      "contributions": 17440
     },
     {
       "login": "claude",
-      "contributions": 1670
+      "contributions": 2379
     },
     {
       "login": "cursoragent",
-      "contributions": 203
+      "contributions": 350
     },
     {
       "login": "cursor[bot]",
-      "contributions": 55
+      "contributions": 61
     },
     {
       "login": "dependabot[bot]",
-      "contributions": 41
+      "contributions": 45
     }
   ],
-  "workflows": 91,
+  "workflows": 151,
   "languages": {
-    "TypeScript": 44423591,
-    "HTML": 4556214,
-    "JavaScript": 1568757,
-    "CSS": 1007682,
-    "Shell": 668428,
-    "Python": 401478,
-    "PLpgSQL": 103922
+    "TypeScript": 75757136,
+    "HTML": 25031001,
+    "JavaScript": 3686376,
+    "CSS": 2304283,
+    "Shell": 1763151,
+    "Python": 618827,
+    "PLpgSQL": 139707,
+    "Dockerfile": 1156
   }
 }
