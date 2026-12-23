@@ -1,0 +1,27 @@
+# Goes red when the daily count stops (growthpigs/personal-brand#801). It stopped once, on
+# 17 September 2026, and nobody was told for three months. This runs on GitHub, not on the Mac
+# that counts, so it still runs when that Mac or its schedule is what broke.
+# The count lands at 05:10 Paris. 50 hours means two missed days in a row.
+name: Is the count fresh?
+on:
+  schedule: [{ cron: '17 7 * * *' }]
+  workflow_dispatch:
+    inputs: { max_hours: { description: 'Oldest age allowed, in hours', default: '50' } }
+  push: { paths: ['.github/workflows/stale-count.yml'] }
+permissions: { contents: read }
+jobs:
+  fresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env: { MAX_HOURS: "${{ inputs.max_hours || '50' }}" }
+        run: |
+          at=$(jq -er .generated_at proof.json)
+          prs=$(jq -er .counts.merged_prs_total.value proof.json)
+          age=$(( ( $(date +%s) - $(date -d "$at" +%s) ) / 3600 ))
+          echo "last count $at, ${age}h old, limit ${MAX_HOURS}h, $prs merged pull requests"
+          if [ "$age" -ge "$MAX_HOURS" ]; then
+            echo "::error::The daily count stopped ${age}h ago. On the Mac: tail ~/Library/Logs/proof-snapshot.log"
+            exit 1
+          fi
