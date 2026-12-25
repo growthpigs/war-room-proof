@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-25T04:10:06.860Z",
+  "generated_at": "2026-12-25T09:13:43.373Z",
   "repo": "growthpigs/alpha-war-room",
   "repo_private": true,
   "method": "gh api search/issues (authenticated); tree counts from git ls-tree on origin/main",
   "first_merged_pr": "2025-10-12T11:13:10Z",
   "counts": {
     "merged_prs_total": {
-      "value": 13159,
-      "query": "repo:growthpigs/alpha-war-room is:pr is:merged"
+      "value": 13181,
+      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:<=2026-12-25T09:13:43Z"
     },
     "merged_prs_30d": {
-      "value": 1167,
-      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:>=2026-11-25"
+      "value": 1164,
+      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:2026-11-25T09:13:43Z..2026-12-25T09:13:43Z"
     },
     "merged_prs_7d": {
-      "value": 306,
-      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:>=2026-12-18"
+      "value": 312,
+      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:2026-12-18T09:13:43Z..2026-12-25T09:13:43Z"
     },
     "issues_closed_total": {
-      "value": 3156,
-      "query": "repo:growthpigs/alpha-war-room is:issue is:closed"
+      "value": 3158,
+      "query": "repo:growthpigs/alpha-war-room is:issue is:closed closed:<=2026-12-25T09:13:43Z"
     },
     "issues_open": {
-      "value": 3087,
+      "value": 3091,
       "query": "repo:growthpigs/alpha-war-room is:issue is:open"
     }
   },
   "tree": {
-    "commits_main": 27806,
-    "commits_30d": 2091,
-    "test_files": 4401,
-    "source_files_ts": 7712,
+    "commits_main": 27857,
+    "commits_30d": 2107,
+    "test_files": 4419,
+    "source_files_ts": 7747,
     "migrations": 426,
     "workflow_files": 138,
-    "head": "39fd0a7733"
+    "head": "bb43c3c70e"
   },
   "contributors": [
     {
       "login": "growthpigs",
-      "contributions": 17565
+      "contributions": 17612
     },
     {
       "login": "claude",
@@ -59,10 +59,10 @@
   ],
   "workflows": 151,
   "languages": {
-    "TypeScript": 76263336,
+    "TypeScript": 76774059,
     "HTML": 25031001,
-    "JavaScript": 3690336,
-    "CSS": 2304827,
+    "JavaScript": 3708441,
+    "CSS": 2313924,
     "Shell": 1763151,
     "Python": 618827,
     "PLpgSQL": 139707,
