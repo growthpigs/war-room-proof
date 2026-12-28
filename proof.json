@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-27T04:10:06.944Z",
+  "generated_at": "2026-12-28T04:10:06.183Z",
   "repo": "growthpigs/alpha-war-room",
   "repo_private": true,
   "method": "gh api search/issues (authenticated); tree counts from git ls-tree on origin/main",
   "first_merged_pr": "2025-10-12T11:13:10Z",
   "counts": {
     "merged_prs_total": {
-      "value": 13247,
-      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:<=2026-12-27T04:10:06Z"
+      "value": 13290,
+      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:<=2026-12-28T04:10:06Z"
     },
     "merged_prs_30d": {
-      "value": 1171,
-      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:2026-11-27T04:10:06Z..2026-12-27T04:10:06Z"
+      "value": 1155,
+      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:2026-11-28T04:10:06Z..2026-12-28T04:10:06Z"
     },
     "merged_prs_7d": {
-      "value": 320,
-      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:2026-12-20T04:10:06Z..2026-12-27T04:10:06Z"
+      "value": 302,
+      "query": "repo:growthpigs/alpha-war-room is:pr is:merged merged:2026-12-21T04:10:06Z..2026-12-28T04:10:06Z"
     },
     "issues_closed_total": {
-      "value": 3161,
-      "query": "repo:growthpigs/alpha-war-room is:issue is:closed closed:<=2026-12-27T04:10:06Z"
+      "value": 3175,
+      "query": "repo:growthpigs/alpha-war-room is:issue is:closed closed:<=2026-12-28T04:10:06Z"
     },
     "issues_open": {
-      "value": 3126,
+      "value": 3134,
       "query": "repo:growthpigs/alpha-war-room is:issue is:open"
     }
   },
   "tree": {
-    "commits_main": 27982,
-    "commits_30d": 2135,
-    "test_files": 4443,
-    "source_files_ts": 7788,
-    "migrations": 426,
+    "commits_main": 28061,
+    "commits_30d": 2086,
+    "test_files": 4465,
+    "source_files_ts": 7827,
+    "migrations": 428,
     "workflow_files": 140,
-    "head": "5179610018"
+    "head": "4d3048c574"
   },
   "contributors": [
     {
       "login": "growthpigs",
-      "contributions": 17740
+      "contributions": 17819
     },
     {
       "login": "claude",
@@ -59,12 +59,12 @@
   ],
   "workflows": 154,
   "languages": {
-    "TypeScript": 77235263,
+    "TypeScript": 77627219,
     "HTML": 25032199,
-    "JavaScript": 3716372,
+    "JavaScript": 4922512,
     "CSS": 2318048,
-    "Shell": 1766479,
-    "Python": 618827,
+    "Shell": 1770540,
+    "Python": 626465,
     "PLpgSQL": 139707,
     "Dockerfile": 1156
   }
