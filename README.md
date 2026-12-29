@@ -4,11 +4,11 @@ Daily snapshot of the private repository behind [app.thewarroom.ai](https://app.
 
 The repository is private because it is a client's product. This one is public so the numbers can be checked: every commit here is timestamped by GitHub, and `history/` keeps one file per day.
 
-| As of 2026-12-28 | |
+| As of 2026-12-29 | |
 |---|---|
-| Merged pull requests since 2025-10-12 | **13290** |
-| Merged in the last 30 days | **1155** |
-| Test files on `main` | **4465** |
+| Merged pull requests since 2025-10-12 | **13319** |
+| Merged in the last 30 days | **1168** |
+| Test files on `main` | **4470** |
 | Files in migration folders | **428** |
 
 How it is produced: [`proof-snapshot.mjs`](proof-snapshot.mjs) runs `gh api search/issues` against the repository and `git ls-tree` on its `main` branch, then writes `proof.json`. The query strings ship inside the JSON. Nothing is typed by hand.
